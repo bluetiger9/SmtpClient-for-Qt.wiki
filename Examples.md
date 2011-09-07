@@ -161,5 +161,4 @@ int main(int argc, char *argv[])
     smtp.quit();
 }
 ```
-The result will be somthing like this:
-![Example 3 result](http://imagerz.com/QEEXDUtvAwMGVVtPFQVQ)
+The result will be something like this: http://imagerz.com/QEEXDUtvAwMGVVtPFQVQ
