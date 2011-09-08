@@ -22,6 +22,6 @@ The SmtpClient for Qt is small library writen for Qt 4 (C++ version) that allows
 
 ## Examples:
 
-* [Example 1 - A simple (text only) email](Examples#wiki-example1)
-* [Example 2 - Sending attachments](Examples#wiki-example2)
-* [Example 3 - HTML email with embedded images (inline files)](Examples#wiki-example3)
+* [Example 1 - A simple (text only) email](https://github.com/bluetiger9/SmtpClient-for-Qt/wiki/Examples#wiki-example1)
+* [Example 2 - Sending attachments](https://github.com/bluetiger9/SmtpClient-for-Qt/wiki/Examples#wiki-example2)
+* [Example 3 - HTML email with embedded images (inline files)](https://github.com/bluetiger9/SmtpClient-for-Qt/wiki/Examples#wiki-example3)
