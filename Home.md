@@ -19,3 +19,9 @@ The SmtpClient for Qt is small library writen for Qt 4 (C++ version) that allows
 - diferent character sets (ascii, utf-8, etc) and encoding methods (7bit, 8bit, base64)
 
 - error handling
+
+## Examples:
+
+* [Example 1 - A simple (text only) email](Examples#wiki-example1)
+* [Example 2 - Sending attachments](Examples#wiki-example2)
+* [Example 3 - HTML email with embedded images (inline files)](Examples#wiki-example3)
