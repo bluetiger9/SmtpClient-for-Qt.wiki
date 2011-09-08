@@ -1,5 +1,10 @@
 Here are some examples that sows how to use the SmtpClient for Qt.
-### Example 1 - A simple (text only) email
+### Contents:
+* [Example 1 - A simple (text only) email](#example1)
+* [Example 2 - Sending attachments](#example2)
+* [Example 3 - Example 3 - HTML email with embedded images (inline files)](#example3)
+
+<h3 id="example1"> Example 1 - A simple (text only) email </h3>
 
 ```c++
 #include <QtGui/QApplication>
@@ -50,7 +55,7 @@ int main(int argc, char *argv[])
 
 }
 ```
-### Example 2 - Sending attachments
+<h3 id="example2"> Example 2 - Sending attachments </h3>
 
 ```c++
 #include <QtGui/QApplication>
@@ -102,7 +107,7 @@ int main(int argc, char *argv[])
 
 }
 ```
-### Example 3 - HTML email with embedded images (inline files)
+<h3 id="example3"> Example 3 - HTML email with embedded images (inline files) </h3>
 
 ```c++
 #include <QtGui/QApplication>
