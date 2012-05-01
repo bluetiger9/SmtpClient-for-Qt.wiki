@@ -90,7 +90,7 @@ int main(int argc, char *argv[])
     MimeAttachment attachment (new QFile("image1.jpg"));
 
     // the file type can be setted. (by default is application/octet-stream)
-    attachment.setType("image/jpg");
+    attachment.setContentType("image/jpg");
 
     // Now add it to message
     message.addPart(&attachment);
@@ -148,11 +148,11 @@ int main(int argc, char *argv[])
 
     // An unique content id must be setted
     image1.setContentId("image1");
-    image1.setType("image/jpg");
+    image1.setContentType("image/jpg");
 
     MimeInlineFile image2 (new QFile("image2.jpg"));
     image2.setContentId("image2");
-    image2.setType("image/jpg");
+    image2.setContentType("image/jpg");
 
     message.addPart(&html);
     message.addPart(&image1);
