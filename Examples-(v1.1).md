@@ -30,9 +30,12 @@ int main(int argc, char *argv[])
     // Now we create a MimeMessage object. This will be the email.
 
     MimeMessage message;
+    
+    EmailAddress sender("your_email_address@gmail.com", "Your Name");
+    message.setSender(&sender);
 
-    message.setSender(new EmailAddress("your_email_address@gmail.com", "Your Name"));
-    message.addRecipient(new EmailAddress("recipient@host.com", "Recipient's Name"));
+    EmailAddress recipient("recipient@host.com", "Recipient's Name");
+    message.addRecipient(&recipient);
     message.setSubject("SmtpClient for Qt - Demo");
 
     // Now add some text to the email.
@@ -76,8 +79,11 @@ int main(int argc, char *argv[])
 
     MimeMessage message;
 
-    message.setSender(new EmailAddress("your_email_address@gmail.com", "Your Name"));
-    message.addRecipient(new EmailAddress("recipient@host.com", "Recipient's Name"));
+    EmailAddress sender("your_email_address@gmail.com", "Your Name");
+    message.setSender(&sender);
+
+    EmailAddress recipient("recipient@host.com", "Recipient's Name");
+    message.addRecipient(&recipient);
     message.setSubject("SmtpClient for Qt - Demo");
 
     // Add some text
@@ -87,7 +93,8 @@ int main(int argc, char *argv[])
     message.addPart(&text);
 
     // Now we create the attachment object
-    MimeAttachment attachment (new QFile("image1.jpg"));
+    QFile image("image1.jpg");
+    MimeAttachment attachment(&image);
 
     // the file type can be setted. (by default is application/octet-stream)
     attachment.setContentType("image/jpg");
@@ -96,7 +103,9 @@ int main(int argc, char *argv[])
     message.addPart(&attachment);
 
     // Add an another attachment
-    message.addPart(new MimeAttachment(new QFile("document.pdf")));
+    QFile document("document.pdf")
+    MimeAttachment documentAttachment(&document);
+    message.addPart(&documentAttachment);
 
     // Now we can send the mail
 
@@ -128,8 +137,11 @@ int main(int argc, char *argv[])
 
     MimeMessage message;
 
-    message.setSender(new EmailAddress("your_email@gmail.com", "Your Name"));
-    message.addRecipient(new EmailAddress("recipient@host.com", "Recipient's Name"));
+    EmailAddress sender("your_email_address@gmail.com", "Your Name");
+    message.setSender(&sender);
+
+    EmailAddress recipient("recipient@host.com", "Recipient's Name");
+    message.addRecipient(&recipient);
     message.setSubject("SmtpClient for Qt - Example 3 - Html email with images");
 
 
@@ -144,13 +156,15 @@ int main(int argc, char *argv[])
 
 
     // Create a MimeInlineFile object for each image
-    MimeInlineFile image1 (new QFile("image1.jpg"));
+    QFile imageFile1("image1.jpg");
+    MimeInlineFile image1 (&imageFile1);
 
     // An unique content id must be setted
     image1.setContentId("image1");
     image1.setContentType("image/jpg");
 
-    MimeInlineFile image2 (new QFile("image2.jpg"));
+    QFile imageFile2("image2.jpg");
+    MimeInlineFile image2 (&imageFile2);
     image2.setContentId("image2");
     image2.setContentType("image/jpg");
 
