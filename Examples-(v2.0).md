@@ -168,6 +168,3 @@ int main(int argc, char *argv[])
     smtp.quit();
 }
 ```
-The result will be something like this:
-
-![Result](http://img546.imageshack.us/img546/2483/smtpclientforqtexample3.png)
