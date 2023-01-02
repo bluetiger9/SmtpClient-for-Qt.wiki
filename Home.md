@@ -20,8 +20,7 @@ The SmtpClient for Qt is small library writen for Qt 4 (C++ version) that allows
 
 - error handling
 
-## Examples:
+## Examples
 
-* [Example 1 - A simple (text only) email](https://github.com/bluetiger9/SmtpClient-for-Qt/wiki/Examples#wiki-example1)
-* [Example 2 - Sending attachments](https://github.com/bluetiger9/SmtpClient-for-Qt/wiki/Examples#wiki-example2)
-* [Example 3 - HTML email with embedded images (inline files)](https://github.com/bluetiger9/SmtpClient-for-Qt/wiki/Examples#wiki-example3)
+See [Examples-(v2.0)](https://github.com/bluetiger9/SmtpClient-for-Qt/wiki/Examples-(v2.0))
+
